@@ -1,0 +1,43 @@
+개발환경 맞추기 — 톰의 이상한 미니어처 가게 (2026-11-27 기준, 용성 PC)
+=====================================================================
+
+[1] 반드시 같아야 하는 것
+- Unity 에디터 : 6000.3.21f1  (리비전 c02631ffc030)
+    Unity Hub > Installs 에서 정확히 이 버전. 다른 버전으로 열면 업그레이드 창이 뜸 → 열지 말고 버전부터 맞추기
+- 설치 모듈    : Windows Build Support(기본) / Quest 빌드 시 Android Build Support(+OpenJDK, SDK&NDK)
+- 운영체제     : Windows 10/11 64bit (용성: Windows 11)
+- Git          : 설치 필요 (Unity MCP 패키지를 GitHub 에서 받음) https://git-scm.com
+
+[2] zip 을 풀면 자동으로 같아지는 것 (따로 손댈 필요 없음)
+- 패키지(Packages/manifest.json)
+    URP 17.3.0 · XR Interaction Toolkit 3.3.2 · OpenXR 1.16.1 · XR Management 4.7.0
+    Input System 1.20.0 · Recorder 5.1.8 · Timeline 1.8.12 · AI Navigation 2.0.14
+- XR 설정 : OpenXR 로더(시작 시 자동 초기화)
+    PC: Oculus Touch Controller Profile / Android: Meta Quest 기능 + Oculus Touch Controller Profile
+- 입력 : Input System (New) · 색 공간 Linear · 렌더 URP
+- 레이어 : 8 ThirdPerson, 9 FirstPersonOnly (3인칭 카메라용 — 이름/번호 바꾸지 말 것)
+- 한글 폰트 G마켓 산스 (Assets/_Miniature/Resources/Fonts)
+
+[3] 처음 열고 나서 확인/설정
+1. File > Build Profiles 에서 플랫폼이 Windows 인지 확인 (Android 로 되어 있으면 Windows 로 Switch)
+2. Console 에 빨간 오류 0개인지 확인 (노란 경고는 무시해도 됨)
+3. Unity MCP 패키지 추가 (공유본에서는 Git 없이도 열리도록 빼 둠)
+   Window > Package Manager > + > Add package from git URL
+   https://github.com/CoplayDev/unity-mcp.git?path=/MCPForUnity#main
+   → Window > MCP for Unity 에서 Claude 연결 설정
+   ※ 이 패키지가 추가되면서 Packages/manifest.json 이 바뀜 → 돌려줄 때 Packages 는 보내지 말 것
+4. Assets/Scenes/MiniatureShop.unity 열기 → Play → 화면 확인
+   - 글자가 한글로 나오는지 / 마을·공방이 분홍색(셰이더 깨짐)이 아닌지
+   - F9 자동 시연이 끝까지(약 3분 45초) 가는지
+5. Edit > Project Settings > XR Plug-in Management > Project Validation 에 빨간 항목이 없는지
+
+[4] 헤드셋 / 테스트 방법
+- 헤드셋 없이: XR Device Simulator 가 씬에 들어 있음 → Play 만 누르면 키보드·마우스로 조작
+    (시뮬레이터가 키보드를 많이 쓰므로 게임 단축키는 F1/F5/F9/V 만 사용)
+- Quest 로 PC 테스트: Meta Quest Link(PC 앱) 실행 → Link 연결 → Play
+    OpenXR 런타임이 Meta 로 설정돼 있어야 함 (Meta Quest Link 앱 > 설정 > 일반 > OpenXR 런타임)
+- 빌드: Build Profiles 의 씬 목록이 현재 비어 있음 → 빌드할 때 MiniatureShop.unity 추가 (용성이 담당)
+
+[5] 참고 — 용성 PC 사양
+- Windows 11 · NVIDIA RTX 3080 · Direct3D12
+- 태신 PC 가 많이 낮으면 Play 가 느릴 수 있음 → Game 창 해상도를 낮춰서 확인

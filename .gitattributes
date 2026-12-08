@@ -1,0 +1,72 @@
+# 기본: 텍스트 자동 감지, 줄바꿈 정규화
+* text=auto
+
+# ===== Unity YAML (텍스트로 둠, 직렬화 모드 = Force Text) =====
+*.unity       text
+*.prefab      text
+*.mat         text
+*.asset       text
+*.meta        text
+*.anim        text
+*.controller  text
+*.overrideController text
+*.physicMaterial text
+*.mask        text
+*.playable    text
+*.signal      text
+*.shadergraph text
+*.shadersubgraph text
+*.inputactions text
+*.cs          text diff=csharp
+*.shader      text
+*.hlsl        text
+*.cginc       text
+*.json        text
+*.md          text
+*.txt         text
+
+# ===== 이미지 =====
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.tga   binary
+*.psd   binary
+*.tif   binary
+*.tiff  binary
+*.bmp   binary
+*.gif   binary
+*.exr   binary
+*.hdr   binary
+*.ico   binary
+
+# ===== 3D 모델 =====
+*.fbx   binary
+*.obj   binary
+*.blend binary
+*.dae   binary
+*.3ds   binary
+*.glb   binary
+*.gltf  text
+
+# ===== 오디오 · 영상 =====
+*.wav   binary
+*.mp3   binary
+*.ogg   binary
+*.aif   binary
+*.aiff  binary
+*.mp4   binary
+*.mov   binary
+*.webm  binary
+
+# ===== 폰트 =====
+*.ttf   binary
+*.otf   binary
+
+# ===== 기타 바이너리 =====
+*.dll   binary
+*.so    binary
+*.a     binary
+*.pdf   binary
+*.cubemap binary
+*.unitypackage binary
+*.zip   binary

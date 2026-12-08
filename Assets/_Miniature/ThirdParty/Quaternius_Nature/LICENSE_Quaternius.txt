@@ -1,0 +1,5 @@
+Quaternius - Ultimate Stylized Nature Pack
+https://quaternius.com/packs/ultimatestylizednature.html
+License: CC0 1.0 Universal (public domain, free for any use, no attribution required)
+Source used: github.com/walterpalladino/godot-quaternius-ultimate-stylized-nature (MIT wrapper of the CC0 pack)
+Imported 2026-12-04 for 톰의 이상한 미니어처 가게 (용성). Bark textures downscaled to 1024.

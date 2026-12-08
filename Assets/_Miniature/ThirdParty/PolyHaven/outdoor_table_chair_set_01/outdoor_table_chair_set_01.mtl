@@ -1,0 +1,8 @@
+newmtl outdoor_table_chair_set_01_chair
+Kd 1 1 1
+d 1
+
+newmtl outdoor_table_chair_set_01_table
+Kd 1 1 1
+d 1
+

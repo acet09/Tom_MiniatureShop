@@ -1,0 +1,452 @@
+{
+    "items": [
+        {
+            "mat": "Assets/_Miniature/Materials/Polish/M_Wall__polish.mat",
+            "baseMap": "Assets/_Miniature/Textures/Worn/T_Worn_plaster.png",
+            "color": {
+                "r": 0.7799999713897705,
+                "g": 0.7400000095367432,
+                "b": 0.6599999666213989,
+                "a": 1.0
+            },
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            }
+        },
+        {
+            "mat": "Assets/_Miniature/Materials/Polish/M_Ceiling__polish.mat",
+            "baseMap": "Assets/_Miniature/Textures/Worn/T_Worn_plaster.png",
+            "color": {
+                "r": 0.7200000286102295,
+                "g": 0.6599999666213989,
+                "b": 0.5799999833106995,
+                "a": 1.0
+            },
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            }
+        },
+        {
+            "mat": "Assets/_Miniature/Street/Materials/M_Facade_카페_모모_Brick.mat",
+            "baseMap": "Assets/_Miniature/Street/Textures/T_SU_Brick.png",
+            "color": {
+                "r": 0.7369999289512634,
+                "g": 0.5415000319480896,
+                "b": 0.42899996042251589,
+                "a": 1.0
+            },
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            }
+        },
+        {
+            "mat": "Assets/_Miniature/Materials/Polish/M_Facade_서점__polish.mat",
+            "baseMap": "Assets/_Miniature/Textures/Polish/T_Polish_plaster.png",
+            "color": {
+                "r": 0.2499999701976776,
+                "g": 0.41999995708465578,
+                "b": 0.35999998450279238,
+                "a": 1.0
+            },
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            }
+        },
+        {
+            "mat": "Assets/_Miniature/Street/Materials/M_Facade_백화점_Brick.mat",
+            "baseMap": "Assets/_Miniature/Street/Textures/T_SU_Brick.png",
+            "color": {
+                "r": 0.6919999718666077,
+                "g": 0.5234999656677246,
+                "b": 0.5009999871253967,
+                "a": 1.0
+            },
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            }
+        },
+        {
+            "mat": "Assets/_Miniature/Materials/Polish/M_Facade_꽃집__polish.mat",
+            "baseMap": "Assets/_Miniature/Textures/Polish/T_Polish_plaster.png",
+            "color": {
+                "r": 0.9399999976158142,
+                "g": 0.7400000095367432,
+                "b": 0.7799999713897705,
+                "a": 1.0
+            },
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            }
+        },
+        {
+            "mat": "Assets/_Miniature/Street/Materials/M_Facade_빵집_Brick.mat",
+            "baseMap": "Assets/_Miniature/Street/Textures/T_SU_Brick.png",
+            "color": {
+                "r": 0.7730000019073486,
+                "g": 0.5684999823570252,
+                "b": 0.3839999735355377,
+                "a": 1.0
+            },
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            }
+        },
+        {
+            "mat": "Assets/_Miniature/Materials/Polish/M_Facade_편의점__polish.mat",
+            "baseMap": "Assets/_Miniature/Textures/Polish/T_Polish_plaster.png",
+            "color": {
+                "r": 0.9399999976158142,
+                "g": 0.9399999976158142,
+                "b": 0.9399999976158142,
+                "a": 1.0
+            },
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            }
+        },
+        {
+            "mat": "Assets/_Miniature/Street/Materials/M_Facade_약국_Brick.mat",
+            "baseMap": "Assets/_Miniature/Street/Textures/T_SU_Brick.png",
+            "color": {
+                "r": 0.7279999852180481,
+                "g": 0.5864999890327454,
+                "b": 0.5459999442100525,
+                "a": 1.0
+            },
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            }
+        },
+        {
+            "mat": "Assets/_Miniature/Materials/Polish/M_Facade_장난감_가게__polish.mat",
+            "baseMap": "Assets/_Miniature/Textures/Polish/T_Polish_plaster.png",
+            "color": {
+                "r": 0.41999995708465578,
+                "g": 0.6200000047683716,
+                "b": 0.8600000143051148,
+                "a": 1.0
+            },
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            }
+        },
+        {
+            "mat": "Assets/_Miniature/Street/Materials/M_Facade_시계방_Brick.mat",
+            "baseMap": "Assets/_Miniature/Street/Textures/T_SU_Brick.png",
+            "color": {
+                "r": 0.6110000014305115,
+                "g": 0.325499951839447,
+                "b": 0.24449995160102845,
+                "a": 1.0
+            },
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            }
+        },
+        {
+            "mat": "Assets/_Miniature/Materials/Polish/M_Facade_옷가게__polish.mat",
+            "baseMap": "Assets/_Miniature/Textures/Polish/T_Polish_plaster.png",
+            "color": {
+                "r": 0.949999988079071,
+                "g": 0.949999988079071,
+                "b": 0.9200000166893005,
+                "a": 1.0
+            },
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            }
+        },
+        {
+            "mat": "Assets/_Miniature/Street/Materials/M_Facade_문구점_Brick.mat",
+            "baseMap": "Assets/_Miniature/Street/Textures/T_SU_Brick.png",
+            "color": {
+                "r": 0.6200000047683716,
+                "g": 0.5504999756813049,
+                "b": 0.42899996042251589,
+                "a": 1.0
+            },
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            }
+        },
+        {
+            "mat": "Assets/_Miniature/Materials/Polish/M_Facade_분식집__polish.mat",
+            "baseMap": "Assets/_Miniature/Textures/Polish/T_Polish_plaster.png",
+            "color": {
+                "r": 0.9599999785423279,
+                "g": 0.6200000047683716,
+                "b": 0.35999998450279238,
+                "a": 1.0
+            },
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            }
+        },
+        {
+            "mat": "Assets/_Miniature/Street/Materials/M_Infill_0_Brick.mat",
+            "baseMap": "Assets/_Miniature/Street/Textures/T_SU_Brick.png",
+            "color": {
+                "r": 0.7279999852180481,
+                "g": 0.5324999690055847,
+                "b": 0.41099995374679568,
+                "a": 1.0
+            },
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            }
+        },
+        {
+            "mat": "Assets/_Miniature/Materials/Infill1204/M_Infill_1.mat",
+            "baseMap": "Assets/_Miniature/Textures/Polish/T_Polish_plaster.png",
+            "color": {
+                "r": 0.5499999523162842,
+                "g": 0.6800000071525574,
+                "b": 0.7799999713897705,
+                "a": 1.0
+            },
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            }
+        },
+        {
+            "mat": "Assets/_Miniature/Street/Materials/M_Infill_2_Brick.mat",
+            "baseMap": "Assets/_Miniature/Street/Textures/T_SU_Brick.png",
+            "color": {
+                "r": 0.7010000944137573,
+                "g": 0.42899996042251589,
+                "b": 0.33449995517730715,
+                "a": 1.0
+            },
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            }
+        },
+        {
+            "mat": "Assets/_Miniature/Materials/Infill1204/M_Infill_3.mat",
+            "baseMap": "Assets/_Miniature/Textures/Polish/T_Polish_plaster.png",
+            "color": {
+                "r": 0.6200000047683716,
+                "g": 0.7400000095367432,
+                "b": 0.5799999833106995,
+                "a": 1.0
+            },
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            }
+        },
+        {
+            "mat": "Assets/_Miniature/Street/Materials/M_Infill_4_Brick.mat",
+            "baseMap": "Assets/_Miniature/Street/Textures/T_SU_Brick.png",
+            "color": {
+                "r": 0.7459999918937683,
+                "g": 0.559499979019165,
+                "b": 0.4559999108314514,
+                "a": 1.0
+            },
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            }
+        },
+        {
+            "mat": "Assets/_Miniature/Materials/Infill1204/M_Infill_5.mat",
+            "baseMap": "Assets/_Miniature/Textures/Polish/T_Polish_plaster.png",
+            "color": {
+                "r": 0.7200000286102295,
+                "g": 0.6000000238418579,
+                "b": 0.75,
+                "a": 1.0
+            },
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            }
+        },
+        {
+            "mat": "Assets/_Miniature/Street/Materials/M_Infill_6_Brick.mat",
+            "baseMap": "Assets/_Miniature/Street/Textures/T_SU_Brick.png",
+            "color": {
+                "r": 0.7595000267028809,
+                "g": 0.5055000185966492,
+                "b": 0.3794999420642853,
+                "a": 1.0
+            },
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            }
+        },
+        {
+            "mat": "Assets/_Miniature/Materials/Infill1204/M_Infill_7.mat",
+            "baseMap": "Assets/_Miniature/Textures/Polish/T_Polish_plaster.png",
+            "color": {
+                "r": 0.6599999666213989,
+                "g": 0.6599999666213989,
+                "b": 0.699999988079071,
+                "a": 1.0
+            },
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            }
+        },
+        {
+            "mat": "Assets/_Miniature/Street/Materials/M_Infill_8_Brick.mat",
+            "baseMap": "Assets/_Miniature/Street/Textures/T_SU_Brick.png",
+            "color": {
+                "r": 0.7235000133514404,
+                "g": 0.47399991750717165,
+                "b": 0.41099995374679568,
+                "a": 1.0
+            },
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            }
+        },
+        {
+            "mat": "Assets/_Miniature/Materials/Infill1204/M_Infill_9.mat",
+            "baseMap": "Assets/_Miniature/Textures/Polish/T_Polish_plaster.png",
+            "color": {
+                "r": 0.5799999833106995,
+                "g": 0.7200000286102295,
+                "b": 0.699999988079071,
+                "a": 1.0
+            },
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            }
+        },
+        {
+            "mat": "Assets/_Miniature/Street/Materials/M_Infill_10_Brick.mat",
+            "baseMap": "Assets/_Miniature/Street/Textures/T_SU_Brick.png",
+            "color": {
+                "r": 0.7279999852180481,
+                "g": 0.5324999690055847,
+                "b": 0.41099995374679568,
+                "a": 1.0
+            },
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            }
+        },
+        {
+            "mat": "Assets/_Miniature/Materials/Infill1204/M_Infill_11.mat",
+            "baseMap": "Assets/_Miniature/Textures/Polish/T_Polish_plaster.png",
+            "color": {
+                "r": 0.5499999523162842,
+                "g": 0.6800000071525574,
+                "b": 0.7799999713897705,
+                "a": 1.0
+            },
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            }
+        },
+        {
+            "mat": "Assets/_Miniature/Street/Materials/M_Infill_12_Brick.mat",
+            "baseMap": "Assets/_Miniature/Street/Textures/T_SU_Brick.png",
+            "color": {
+                "r": 0.7010000944137573,
+                "g": 0.42899996042251589,
+                "b": 0.33449995517730715,
+                "a": 1.0
+            },
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            }
+        },
+        {
+            "mat": "Assets/_Miniature/Materials/Infill1204/M_Infill_13.mat",
+            "baseMap": "Assets/_Miniature/Textures/Polish/T_Polish_plaster.png",
+            "color": {
+                "r": 0.6200000047683716,
+                "g": 0.7400000095367432,
+                "b": 0.5799999833106995,
+                "a": 1.0
+            },
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            }
+        },
+        {
+            "mat": "Assets/_Miniature/Street/Materials/M_Infill_14_Brick.mat",
+            "baseMap": "Assets/_Miniature/Street/Textures/T_SU_Brick.png",
+            "color": {
+                "r": 0.7459999918937683,
+                "g": 0.559499979019165,
+                "b": 0.4559999108314514,
+                "a": 1.0
+            },
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            }
+        },
+        {
+            "mat": "Assets/_Miniature/Materials/Infill1204/M_Infill_15.mat",
+            "baseMap": "Assets/_Miniature/Textures/Polish/T_Polish_plaster.png",
+            "color": {
+                "r": 0.7200000286102295,
+                "g": 0.6000000238418579,
+                "b": 0.75,
+                "a": 1.0
+            },
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            }
+        },
+        {
+            "mat": "Assets/_Miniature/Street/Materials/M_Infill_16_Brick.mat",
+            "baseMap": "Assets/_Miniature/Street/Textures/T_SU_Brick.png",
+            "color": {
+                "r": 0.7595000267028809,
+                "g": 0.5055000185966492,
+                "b": 0.3794999420642853,
+                "a": 1.0
+            },
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            }
+        },
+        {
+            "mat": "Assets/_Miniature/Materials/Infill1204/M_Infill_17.mat",
+            "baseMap": "Assets/_Miniature/Textures/Polish/T_Polish_plaster.png",
+            "color": {
+                "r": 0.6599999666213989,
+                "g": 0.6599999666213989,
+                "b": 0.699999988079071,
+                "a": 1.0
+            },
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            }
+        }
+    ]
+}

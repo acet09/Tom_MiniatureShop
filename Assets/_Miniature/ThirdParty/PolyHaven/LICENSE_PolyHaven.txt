@@ -1,0 +1,3 @@
+Poly Haven models (https://polyhaven.com) - License: CC0 1.0 (public domain, free for any use, no attribution required)
+street_lamp_01, street_lamp_02, outdoor_table_chair_set_01, metal_trash_can
+Source mirror: github.com/zuujis-cc0/polyhaven-models-* (CC0). Converted glTF -> OBJ, ARM -> URP metallic/smoothness + AO maps (2026-12-04, 용성)

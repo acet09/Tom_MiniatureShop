@@ -1,0 +1,100 @@
+# ===== Unity 기본 (자동 생성·캐시) =====
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+crashlytics-buildsettings.json
+
+# ===== IDE · 솔루션 (Unity가 다시 만듦) =====
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# ===== 빌드·패키지 산출물 =====
+*.apk
+*.aab
+*.unitypackage
+*.zip
+*.app
+
+# ===== 이 프로젝트의 작업용 폴더 (용량 큼 · 개인 작업물) =====
+/Captures/
+/DemoReports/
+/Deploy/
+/Screenshots~/
+/_to_delete/
+/ziZq1cOW
+/Assets/Screenshots/
+/Assets/Screenshots.meta
+/Assets/Screenshots~/
+/Assets/_Recovery/
+/Assets/_Recovery.meta
+
+# ===== 서드파티 에셋 (Unity Asset Store · 공개 저장소 재배포 불가) =====
+# 받은 사람은 README 의 '필요한 에셋' 목록대로 따로 임포트해야 함
+/Assets/Factory Tools/
+/Assets/Factory Tools.meta
+/Assets/Hodaart/
+/Assets/Hodaart.meta
+/Assets/Palmov Island/
+/Assets/Palmov Island.meta
+/Assets/SimplePoly City - Low Poly Assets/
+/Assets/SimplePoly City - Low Poly Assets.meta
+/Assets/ToonyTinyPeople/
+/Assets/ToonyTinyPeople.meta
+/Assets/ithappy/
+/Assets/ithappy.meta
+# 위 에셋을 _Miniature 안으로 복사해 둔 폴더
+/Assets/_Miniature/Characters/Hodaart/
+/Assets/_Miniature/Characters/Hodaart.meta
+/Assets/_Miniature/Characters/Hodaart_Medieval/
+/Assets/_Miniature/Characters/Hodaart_Medieval.meta
+/Assets/_Miniature/Characters/Toony_Medieval/
+/Assets/_Miniature/Characters/Toony_Medieval.meta
+# (CC0 무료 에셋 Quaternius · Kenney · PolyHaven 은 공개 가능 → 포함)
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 인계 문서 (로컬 전용) =====
+/용성_클로드코드_인계.md
+/태신_LLM_프롬프트.md
+
+# ===== 출처 확인 안 된 / Asset Store 에셋 (별도 임포트·전달) =====
+/Assets/_Miniature/Taesin/ThirdParty/KnightStatue/
+/Assets/_Miniature/Taesin/ThirdParty/KnightStatue.meta
+/Assets/_Miniature/Characters/Villagers/
+/Assets/_Miniature/Characters/Villagers.meta
+# Asset Store 에셋에서 잘라내거나 합친 메시 (Knight Statue, Palmov Island)
+/Assets/_Miniature/Taesin/Meshes/KnightStatue/
+/Assets/_Miniature/Taesin/Meshes/KnightStatue.meta
+/Assets/_Miniature/Taesin/Displays/Meshes/
+/Assets/_Miniature/Taesin/Displays/Meshes.meta
+/Assets/_Miniature/Taesin/Town/Meshes/MED_Palmov.asset
+/Assets/_Miniature/Taesin/Town/Meshes/MED_Palmov.asset.meta

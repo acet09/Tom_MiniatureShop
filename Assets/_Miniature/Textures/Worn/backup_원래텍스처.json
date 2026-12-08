@@ -1,0 +1,59 @@
+{
+    "items": [
+        {
+            "mat": "Assets/_Miniature/Materials/Polish/M_Wall__polish.mat",
+            "baseMap": "Assets/_Miniature/Textures/Polish/T_Polish_plaster.png",
+            "bumpMap": "Assets/_Miniature/Textures/Polish/T_Polish_plaster_N.png"
+        },
+        {
+            "mat": "Assets/_Miniature/Materials/Polish/M_Ceiling__polish.mat",
+            "baseMap": "Assets/_Miniature/Textures/Polish/T_Polish_plaster.png",
+            "bumpMap": "Assets/_Miniature/Textures/Polish/T_Polish_plaster_N.png"
+        },
+        {
+            "mat": "Assets/_Miniature/Materials/Polish/M_Trim__polish.mat",
+            "baseMap": "Assets/_Miniature/Textures/Polish/T_Polish_plaster.png",
+            "bumpMap": "Assets/_Miniature/Textures/Polish/T_Polish_plaster_N.png"
+        },
+        {
+            "mat": "Assets/_Miniature/Materials/Polish/M_Floor__polish.mat",
+            "baseMap": "Assets/_Miniature/Textures/Polish/T_Polish_planks.png",
+            "bumpMap": "Assets/_Miniature/Textures/Polish/T_Polish_planks_N.png"
+        },
+        {
+            "mat": "Assets/_Miniature/Materials/Polish/M_Wood__polish.mat",
+            "baseMap": "Assets/_Miniature/Textures/Polish/T_Polish_wood.png",
+            "bumpMap": "Assets/_Miniature/Textures/Polish/T_Polish_wood_N.png"
+        },
+        {
+            "mat": "Assets/_Miniature/Materials/Polish/M_WoodDark__polish.mat",
+            "baseMap": "Assets/_Miniature/Textures/Polish/T_Polish_wood.png",
+            "bumpMap": "Assets/_Miniature/Textures/Polish/T_Polish_wood_N.png"
+        },
+        {
+            "mat": "Assets/_Miniature/Materials/Polish/M_Door__polish.mat",
+            "baseMap": "Assets/_Miniature/Textures/Polish/T_Polish_wood.png",
+            "bumpMap": "Assets/_Miniature/Textures/Polish/T_Polish_wood_N.png"
+        },
+        {
+            "mat": "Assets/_Miniature/Materials/Polish/M_ShopDoor__polish.mat",
+            "baseMap": "Assets/_Miniature/Textures/Polish/T_Polish_wood.png",
+            "bumpMap": "Assets/_Miniature/Textures/Polish/T_Polish_wood_N.png"
+        },
+        {
+            "mat": "Assets/_Miniature/Materials/Polish/M_Frame__polish.mat",
+            "baseMap": "Assets/_Miniature/Textures/Polish/T_Polish_wood.png",
+            "bumpMap": "Assets/_Miniature/Textures/Polish/T_Polish_wood_N.png"
+        },
+        {
+            "mat": "Assets/_Miniature/Materials/Polish/M_P_woodLight__polish.mat",
+            "baseMap": "Assets/_Miniature/Textures/Polish/T_Polish_wood.png",
+            "bumpMap": "Assets/_Miniature/Textures/Polish/T_Polish_wood_N.png"
+        },
+        {
+            "mat": "Assets/_Miniature/Materials/Polish/M_P_woodMid__polish.mat",
+            "baseMap": "Assets/_Miniature/Textures/Polish/T_Polish_wood.png",
+            "bumpMap": "Assets/_Miniature/Textures/Polish/T_Polish_wood_N.png"
+        }
+    ]
+}
